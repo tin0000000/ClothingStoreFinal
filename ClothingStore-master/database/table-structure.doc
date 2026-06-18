@@ -1,0 +1,56 @@
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>ClothingStore Table Structure</title>
+</head>
+<body>
+    <h1>ClothingStore Table Structure</h1>
+    <h2>tblUser</h2>
+    <p>Stores customer registration information and verification status.</p>
+    <ul>
+        <li>user_id INT PRIMARY KEY AUTO_INCREMENT</li>
+        <li>first_name VARCHAR(80) NOT NULL</li>
+        <li>last_name VARCHAR(80) NOT NULL</li>
+        <li>email VARCHAR(160) NOT NULL UNIQUE</li>
+        <li>username VARCHAR(80) NOT NULL UNIQUE</li>
+        <li>password_hash VARCHAR(255) NOT NULL</li>
+        <li>phone VARCHAR(30) NOT NULL</li>
+        <li>address VARCHAR(255) NOT NULL</li>
+        <li>is_verified TINYINT(1) NOT NULL DEFAULT 0</li>
+        <li>created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP</li>
+    </ul>
+    <h2>tblAdmin</h2>
+    <p>Stores administrator accounts used to verify and manage customers.</p>
+    <ul>
+        <li>admin_id INT PRIMARY KEY AUTO_INCREMENT</li>
+        <li>full_name VARCHAR(120) NOT NULL</li>
+        <li>username VARCHAR(80) NOT NULL UNIQUE</li>
+        <li>password_hash VARCHAR(255) NOT NULL</li>
+        <li>email VARCHAR(160) NOT NULL UNIQUE</li>
+        <li>created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP</li>
+    </ul>
+    <h2>tblClothes</h2>
+    <p>Stores clothing inventory records.</p>
+    <ul>
+        <li>clothes_id INT PRIMARY KEY AUTO_INCREMENT</li>
+        <li>item_name VARCHAR(140) NOT NULL</li>
+        <li>category VARCHAR(80) NOT NULL</li>
+        <li>size VARCHAR(20) NOT NULL</li>
+        <li>colour VARCHAR(40) NOT NULL</li>
+        <li>price DECIMAL(10,2) NOT NULL</li>
+        <li>stock_quantity INT NOT NULL</li>
+        <li>image_url VARCHAR(255) NOT NULL</li>
+    </ul>
+    <h2>tblOrder</h2>
+    <p>Stores customer orders and links users to clothing items.</p>
+    <ul>
+        <li>order_id INT PRIMARY KEY AUTO_INCREMENT</li>
+        <li>user_id INT NOT NULL FOREIGN KEY REFERENCES tblUser(user_id)</li>
+        <li>clothes_id INT NOT NULL FOREIGN KEY REFERENCES tblClothes(clothes_id)</li>
+        <li>quantity INT NOT NULL</li>
+        <li>order_status VARCHAR(60) NOT NULL</li>
+        <li>order_date DATE NOT NULL</li>
+        <li>total_amount DECIMAL(10,2) NOT NULL</li>
+    </ul>
+</body>
+</html>

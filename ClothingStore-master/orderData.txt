@@ -1,0 +1,5 @@
+adlamini|Classic Denim Jacket|1|Paid|2026-05-01
+jdoe|Graphic Tee|2|Processing|2026-05-02
+tnkosi|Slim Fit Chinos|1|Delivered|2026-05-03
+adlamini|Cotton Summer Dress|1|Processing|2026-05-04
+sjacobs|Running Hoodie|1|Pending Verification|2026-05-04

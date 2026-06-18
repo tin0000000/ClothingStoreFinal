@@ -1,0 +1,5 @@
+Primary Administrator|admin|Admin123!|admin@clothingstore.test
+Store Manager|manager|Admin123!|manager@clothingstore.test
+Customer Verifier|verifier|Admin123!|verifier@clothingstore.test
+Inventory Lead|inventory|Admin123!|inventory@clothingstore.test
+Support Admin|support|Admin123!|support@clothingstore.test

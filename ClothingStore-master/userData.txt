@@ -1,0 +1,5 @@
+Amahle|Dlamini|amahle.dlamini@example.com|adlamini|Password123!|0711234567|12 Protea Street, Johannesburg|1
+John|Doe|john.doe@example.com|jdoe|Password123!|0725551100|44 Oak Avenue, Pretoria|1
+Lerato|Mokoena|lerato.mokoena@example.com|lmokoena|Password123!|0734567890|8 Market Road, Soweto|0
+Thabo|Nkosi|thabo.nkosi@example.com|tnkosi|Password123!|0742223344|19 Loop Street, Cape Town|1
+Sarah|Jacobs|sarah.jacobs@example.com|sjacobs|Password123!|0759876543|5 Beach Road, Durban|0

@@ -1,0 +1,5 @@
+Classic Denim Jacket|Jackets|M|Indigo|699.99|18|Urban Loom|Structured denim jacket with metal buttons and everyday layering weight.|https://images.unsplash.com/photo-1543076447-215ad9ba6923
+Cotton Summer Dress|Dresses|S|Yellow|459.99|24|Marula Studio|Light cotton dress with a soft waistline and warm-weather movement.|https://images.unsplash.com/photo-1539008835657-9e8e9680c956
+Slim Fit Chinos|Pants|L|Khaki|399.99|30|Threadline|Tapered chinos cut for smart casual wear and all-day comfort.|https://images.unsplash.com/photo-1473966968600-fa801b869a1a
+Graphic Tee|Tops|M|White|189.99|60|Ink & Hem|Breathable cotton tee with a screen-printed front graphic.|https://images.unsplash.com/photo-1521572163474-6864f9cf17ab
+Running Hoodie|Hoodies|XL|Charcoal|549.99|15|Pacewear|Soft fleece hoodie with ribbed cuffs and a relaxed athletic fit.|https://images.unsplash.com/photo-1556821840-3a63f95609a7
